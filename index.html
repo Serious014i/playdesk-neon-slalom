@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Neon Slalom</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./sandbox-shim.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div class="hud-left">
+        <div class="pill"><span class="lbl">SCORE</span><span id="scoreVal">0</span></div>
+        <div class="pill"><span class="lbl">GATES</span><span id="gateVal">0</span></div>
+        <div class="pill"><span class="lbl">SPEED</span><span id="spdVal">120</span></div>
+      </div>
+      <div class="hud-right">
+        <div class="pill"><span class="lbl">BEST</span><span id="bestVal">0</span></div>
+        <button id="muteBtn" class="icon-btn" type="button">SFX</button>
+      </div>
+    </div>
+    <div id="overlay" class="overlay">
+      <div class="card">
+        <h1 id="ovTitle">NEON SLALOM</h1>
+        <p id="ovSub">Carve down an alpine neon glacier! Thread glowing slalom gates to build your multiplier and dodge cyber-pines and ice boulders.</p>
+        <div class="controls-hint">A/D or Left/Right or Drag: Carve &bull; Space: Tuck Boost</div>
+        <div class="btn-row">
+          <button id="playBtn" class="btn primary" type="button">DROP IN</button>
+          <button id="adBtn" class="btn gold hidden" type="button">SECOND RUN (AD)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./ads.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>
